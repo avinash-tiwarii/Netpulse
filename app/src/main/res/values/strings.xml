@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetPulse</string>
+    <string name="notif_channel_name">Live Internet Monitor</string>
+    <string name="notif_channel_desc">Persistent banner showing live internet speed and active apps using data</string>
+</resources>
